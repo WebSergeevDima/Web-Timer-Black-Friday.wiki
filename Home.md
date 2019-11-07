@@ -1,1 +1,1 @@
-Welcome to the Web-Timer-Black-Friday wiki!
+Adaptive timer for the site "Black Friday" using html, css, javascript. Easy to integrate and customize to fit your needs.
