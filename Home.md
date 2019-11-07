@@ -32,3 +32,14 @@ _**web-timer-black-friday_black-white**_ (Black and white)
 `<div class="web-timer-black-friday web-timer-black-friday_red-white">`
 
 `<div class="web-timer-black-friday web-timer-black-friday_black-white">`
+
+# Configuration
+
+You may or may not show the button to close the timer. At the same time, you can indicate whether you want the banner to close forever or appear again when the page is refreshed
+
+**In web-timer-black-friday.js**
+
+configuration = {
+            closeButton: true, //Show button to close
+            closeSave: true, //Save banner close
+        }
