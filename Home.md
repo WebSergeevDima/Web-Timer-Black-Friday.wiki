@@ -6,7 +6,7 @@ You can set the date in the attribute: **data-timer-time**
 
 ### Example
 
-`<div class="web-timer-black-friday" data-timer-time="**2019.11.07 22:02:3+03:00**">`
+`<div class="web-timer-black-friday" data-timer-time="`**2019.11.07 22:02:3+03:00**`">`
 
 # Resize
 
