@@ -5,22 +5,22 @@ Adaptive timer for the site "Black Friday" using html, css, javascript. Easy to 
 In the tag _class="web-timer-black-friday"_ add class _web-timer-black-friday_size-big_
 
 ## Example
+
 `<div class="web-timer-black-friday web-timer-black-friday_size-big">`
 
 # Template
 
 In the tag _class="web-timer-black-friday"_ add class:
 
-Template Black and cyan
-_web-timer-black-friday_black-cyan_
+_**web-timer-black-friday_black-cyan**_ (Black and cyan)
 
-Template Red and white
-_web-timer-black-friday_red-white_
+_**web-timer-black-friday_red-white**_ (Red and white)
 
-Template Black and white
-_web-timer-black-friday_black-white_
+_**web-timer-black-friday_black-white**_ (Black and white)
 
 ## Example
 `<div class="web-timer-black-friday web-timer-black-friday_black-cyan">`
+
 `<div class="web-timer-black-friday web-timer-black-friday_red-white">`
+
 `<div class="web-timer-black-friday web-timer-black-friday_black-white">`
